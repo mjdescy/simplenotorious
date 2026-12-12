@@ -22,4 +22,9 @@
   <supports><control>keyboard</control><control>pointing</control></supports>
   <requires><display_length compare="ge">360</display_length></requires>
   <categories><category>Utility</category><category>TextEditor</category></categories>
+  <releases>
+    <release version="0.3.0" date="2026-12-12">
+      <description><p>Updated to the GNOME 50 runtime.</p></description>
+    </release>
+  </releases>
 </component>
